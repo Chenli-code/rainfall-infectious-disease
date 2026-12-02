@@ -1,0 +1,5 @@
+required <- c("data.table", "dlnm", "gnm", "lubridate", "mixmeta")
+missing <- setdiff(required, rownames(installed.packages()))
+if (length(missing)) install.packages(missing, repos = "https://cloud.r-project.org")
+missing <- setdiff(required, rownames(installed.packages()))
+if (length(missing)) stop("Install the following packages: ", paste(missing, collapse = ", "))

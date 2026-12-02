@@ -1,0 +1,43 @@
+# Working inputs and outputs
+/work/
+/data/
+/results/
+/figure/
+/map/
+/output/
+/outputs/
+/withincity_IRR_out/
+
+# Data, document and graphics formats must stay outside this code release
+*.[rR][dD][sS]
+*.[rR][dD][aA][tT][aA]
+*.[rR][dD][aA]
+*.csv
+*.tsv
+*.parquet
+*.xlsx
+*.xls
+*.pptx
+*.docx
+*.png
+*.tif
+*.tiff
+*.pdf
+*.shp
+*.shx
+*.dbf
+*.gpkg
+*.geojson
+*.nc
+*.zip
+*.gz
+*.log
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.env
+
+# Only these two generated fixtures are intended for version control.
+!/example/data/daily_climate_exposure_GEV.rds
+!/example/data/data_mechanism.RDS
